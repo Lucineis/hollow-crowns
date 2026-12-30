@@ -145,3 +145,7 @@ dialog::backdrop{background:#05060ccc}
 .barlink svg{position:static;width:22px;height:22px;fill:none;stroke:#ff6b9d;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.barlink ellipse{stroke:#ffd88f}
 .tobar{display:inline-flex;align-items:center;gap:16px;max-width:100%;margin-top:26px;padding:16px 22px 0 16px;border-radius:16px;background:#3a0d28;color:#fbeef4!important;text-align:left;text-decoration:none;border-bottom:7px solid #c58f45;line-height:1.35}
 .tobar svg{flex:none;width:58px;height:auto;margin-bottom:-1px;overflow:visible;transition:transform .25s}.tobar:hover>svg{transform:rotate(-5deg) translateY(-4px)}.tobar span{padding-bottom:14px}.tobar b{display:block;color:#ffd88f;font-size:1.15em}
+
+/* painted map */
+.mapbox svg{box-shadow:0 0 0 3px #0b0d18,0 0 0 5px #c9b98a,0 16px 40px #000a}
+.pin path{filter:drop-shadow(0 1px 3px #000)}
