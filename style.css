@@ -149,3 +149,6 @@ dialog::backdrop{background:#05060ccc}
 /* painted map */
 .mapbox svg{box-shadow:0 0 0 3px #0b0d18,0 0 0 5px #c9b98a,0 16px 40px #000a}
 .pin path{filter:drop-shadow(0 1px 3px #000)}
+
+/* the painted bottle, straight off the bar */
+.tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
