@@ -21,7 +21,7 @@ function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();
  const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);
  dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"></div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p>${m.title}. Looks ${m.looks}. ${m.id==="rourke"?"Rides with":"Rules"} ${m.court.replace(/^The /,"the ")}.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
- ${m.last?'<p class="warn">Play him last. All seven of the others are in his story, and it gives a lot away.</p>':""}
+ ${m.last?'<p class="warn">Play him last. All of the others are in his story, and it gives a lot away.</p>':""}
  ${link?`<a class="go" href="${encodeURI(link)}" target="_blank" rel="noopener">Play ${m.name}</a>`:""}
  <p class="said">"${m.quote}"</p>
 

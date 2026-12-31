@@ -50,7 +50,7 @@ window.MEN=[
  ties:{murtagh:"His only son. He signed the order himself.",caradoc:"Terrified of him.",malachy:"Asked him how one kisses the back of a neck. Malachy laughed until he had to be taken outside.",auberon:"\"I was told that you were charming. I have not been charmed.\""}}
 ];
 window.PLACES=[
-{id:"highseat",x:198,y:110,name:"The Highseat",text:"A white hall on top of the last mountain in the world, with eight thrones in it. The biggest one's been occupied for five hundred years by a man who won't wake up. Mind the arm of it. It's sharp.",who:["osric"]},
+{id:"highseat",x:198,y:110,name:"The Highseat",text:"A white hall on top of the last mountain in the world, with a row of thrones in it. The biggest one's been occupied for five hundred years by a man who won't wake up. Mind the arm of it. It's sharp.",who:["osric"]},
 {id:"hush",x:56,y:45,name:"Hush",text:"The winter palace, all white stone and old blue ice, on the edge of a very long drop. Nobody raises their voice there. Lately it's started to drip.",who:["caradoc"]},
 {id:"gloam",x:319,y:38,name:"Gloam",text:"A city built upside down on the underside of a mountain, with a sea of stars below it. It's never had a sunrise. Keep a hand on your purse in the Lantern Market.",who:["malachy"]},
 {id:"hallowfall",x:357,y:140,name:"Hallowfall",text:"It's always the end of October. The dancing never stops and the masks never come off, and it's better not to ask why. There's one leaf left on the big oak.",who:["bastian"]},
@@ -60,7 +60,7 @@ window.PLACES=[
 {id:"road",x:275,y:204,name:"The road",text:"The Huntsman isn't allowed to sleep two nights under the same roof, so he hasn't got one. You'll find a fire, forty hounds, thirty very polite dead people, and a cake that was made with salt.",who:["rourke"]}
 ];
 window.SECRETS=[
-{q:"Why is she called the Candle?",a:"Because you burn her. A bond with a mortal saves a king: once they've traded true names, the crown stops eating him and eats her instead. She'd be old by spring. Every one of them knew it when they bid on you.",w:"Spoils all eight"},
+{q:"Why is she called the Candle?",a:"Because you burn her. A bond with a mortal saves a king: once they've traded true names, the crown stops eating him and eats her instead. She'd be old by spring. Every one of them knew it when they bid on you.",w:"Spoils all of them"},
 {q:"Who are the Huntsman's hounds?",a:"Everyone who ever ran from a king and wasn't worth keeping. They don't remember it. The oldest one, Merry, with the white face, is Rourke's daughter.",w:"Spoils Rourke and Auberon"},
 {q:"What's in Linden's orchard?",a:"Twelve women who asked to go home, and his wife. They're asleep. They've still got ribbons in their hair. He honestly thinks he saved them.",w:"Spoils Linden"},
 {q:"What does Murtagh hear in the pearl?",a:"You, laughing. You spent a whole summer with him three years ago, and you loved each other. It was drowning you, so he paid the sea to take it out of your head.",w:"Spoils Murtagh"},
