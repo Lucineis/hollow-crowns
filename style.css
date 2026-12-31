@@ -154,3 +154,8 @@ dialog::backdrop{background:#05060ccc}
 .tobar>img{flex:none;width:auto;height:124px;margin:0 0 -1px;border:0;border-radius:0;box-shadow:none;background:none;filter:drop-shadow(0 3px 5px #0007);transition:transform .25s}.tobar:hover>img{transform:rotate(-5deg) translateY(-4px)}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+
+
+/* === nights only: no white sections, easy on the eyes in a dark room === */
+.ledger{background:radial-gradient(60rem 34rem at 50% 0,#29325a,transparent 75%),#12162a;color:#e9edf3}.ledger dt{color:#ff9aa4}
+.secret{background:#262d4d;color:#f3ecdc;box-shadow:0 0 0 1px #f3b54a55}
