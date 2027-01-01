@@ -218,3 +218,19 @@ footer{background:linear-gradient(#07070dc0,#07070de0),url(img/frames/hall-mid.w
 @media(max-width:359px){.man .words h2{font-size:2.45rem}.framed .wrap{width:calc(100% - 5.2rem)}}
 @media(min-width:800px){:root{--fw:66rem}.coins{grid-template-columns:repeat(8,1fr)}.man{display:grid;grid-template-columns:19rem 22rem;gap:2.4rem;justify-content:center;align-items:center}.man .arch,.man .words{width:100%;margin:0}.man:nth-child(even){grid-template-columns:22rem 19rem}.man:nth-child(even) .arch{order:2}
  .framed .secrets{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}.framed .secrets .secret{margin-top:1rem}.man .words h2{font-size:4.2rem}.webbox svg{width:100%;margin-inline:auto}}
+
+/* crisp painted walls for big screens, phones keep the small ones */
+@media(min-width:1000px){
+.f-hall{--f1:url(img/frames/hall-top-xl.webp);--f2:url(img/frames/hall-mid-xl.webp);--f3:url(img/frames/hall-bot-xl.webp)}
+.f-treasury{--f1:url(img/frames/treasury-top-xl.webp);--f2:url(img/frames/treasury-mid-xl.webp);--f3:url(img/frames/treasury-bot-xl.webp)}
+.f-realm{--f1:url(img/frames/realm-top-xl.webp);--f2:url(img/frames/realm-mid-xl.webp);--f3:url(img/frames/realm-bot-xl.webp)}
+.f-ledger{--f1:url(img/frames/ledger-top-xl.webp);--f2:url(img/frames/ledger-mid-xl.webp);--f3:url(img/frames/ledger-bot-xl.webp)}
+.f-caradoc{--f1:url(img/frames/caradoc-top-xl.webp);--f2:url(img/frames/caradoc-mid-xl.webp);--f3:url(img/frames/caradoc-bot-xl.webp)}
+.f-malachy{--f1:url(img/frames/malachy-top-xl.webp);--f2:url(img/frames/malachy-mid-xl.webp);--f3:url(img/frames/malachy-bot-xl.webp)}
+.f-rourke{--f1:url(img/frames/rourke-top-xl.webp);--f2:url(img/frames/rourke-mid-xl.webp);--f3:url(img/frames/rourke-bot-xl.webp)}
+.f-auberon{--f1:url(img/frames/auberon-top-xl.webp);--f2:url(img/frames/auberon-mid-xl.webp);--f3:url(img/frames/auberon-bot-xl.webp)}
+.f-linden{--f1:url(img/frames/linden-top-xl.webp);--f2:url(img/frames/linden-mid-xl.webp);--f3:url(img/frames/linden-bot-xl.webp)}
+.f-bastian{--f1:url(img/frames/bastian-top-xl.webp);--f2:url(img/frames/bastian-mid-xl.webp);--f3:url(img/frames/bastian-bot-xl.webp)}
+.f-murtagh{--f1:url(img/frames/murtagh-top-xl.webp);--f2:url(img/frames/murtagh-mid-xl.webp);--f3:url(img/frames/murtagh-bot-xl.webp)}
+.f-osric{--f1:url(img/frames/osric-top-xl.webp);--f2:url(img/frames/osric-mid-xl.webp);--f3:url(img/frames/osric-bot-xl.webp)}
+}
