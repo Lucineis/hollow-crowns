@@ -11,7 +11,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0c16">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23f3b54a' d='M16 1c6 7 8 10 8 14a8 8 0 0 1-16 0c0-4 2-7 8-14z'/><path fill='%23efe8d8' d='M11 23h10v9H11z'/></svg>">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="hero" id="top">
@@ -22,7 +22,7 @@
 <nav aria-label="Sections"><a href="#kings">The kings</a><a href="#start">Where to start</a><a href="#map">The realm</a><a href="#secrets">Secrets</a></nav>
 </header>
 <main>
-<section class="page ledger"><div class="wrap">
+<section class="page framed f-hall" id="candle"><div class="wrap">
 <h2>Every hundred years, they send for a woman</h2>
 <p>One grown woman crosses the border from the mortal side, and in return there isn't a war. She's called the Candle. At home they'll tell you it's an honor. Ask any of the fae why it's called that, and they'll look at their shoes.</p>
 <p>This time it's you. The crowns are failing, the stars are going out, and the kings have come to bid.</p>
@@ -33,15 +33,16 @@
 <div><dt>Never touch a king's wings</dt><dd>It's a death sentence. If one of them touches <em>you</em>, that's another matter.</dd></div>
 <div><dt>Wings don't keep secrets</dt><dd>He can keep his face perfectly still. Watch what's going on behind him.</dd></div>
 </dl></div></section>
-<section class="page kings" id="kings"><div class="wrap"><h2>The kings</h2><p class="lede">Each one's his own story, and you're somebody new in every one. Tap a man to meet him.</p><div class="arcade"></div></div></section>
-<section class="page crowns"><div class="wrap"><h2>What the crowns eat</h2><p class="lede">The land feeds on its king, and every crown has its own taste. Tap one to find out.</p><div class="relics"></div></div></section>
-<section class="page start" id="start"><div class="wrap"><h2>Where to start</h2><p class="lede">Any order you like, with one rule: save Osric for last. All of the others turn up in his.</p><div class="mood" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div></div></section>
-<section class="page map" id="map"><div class="wrap"><h2>The realm</h2><p class="lede">All the courts, and one road that goes everywhere. Tap a flame.</p><div class="mapbox"><svg id="mapsvg" viewBox="0 0 400 400" role="group" aria-label="Map of the realm"><image href="img/map.jpg" width="400" height="400"/></svg><div class="place" aria-live="polite"></div></div></div></section>
-<section class="page web" id="web"><div class="wrap"><h2>Who can't stand who</h2><p class="lede">Tap a crown to see his friends, his brothers, and who's still got his boots.</p><div class="webbox"><svg id="websvg" viewBox="0 0 640 640" role="group" aria-label="How the kings are connected"></svg><div class="webtext" aria-live="polite"></div></div></div></section>
-<section class="page ledger" id="secrets"><div class="wrap"><h2>Pages from the Ledger</h2><p>These give away the worst of it. Break a seal only if you've finished, or if you can't help yourself.</p><div class="secrets"></div></div></section>
+<section class="band" id="kings"><div class="wrap"><h2>The kings</h2><p class="lede">Each one's his own story, and you're somebody new in every one. Tap a crown to find the man it's eating.</p><div class="coins"></div></div></section>
+<div id="men"></div>
+<section class="page crowns framed f-treasury"><div class="wrap"><h2>What the crowns eat</h2><p class="lede">The land feeds on its king, and every crown has its own taste. Tap one to find out.</p><div class="relics"></div></div></section>
+<section class="page start framed f-hall" id="start"><div class="wrap"><h2>Where to start</h2><p class="lede">Any order you like, with one rule: save Osric for last. All of the others turn up in his.</p><div class="mood" role="group" aria-label="Pick a mood"></div><div class="picks" aria-live="polite"></div></div></section>
+<section class="page map framed f-realm" id="map"><div class="wrap"><h2>The realm</h2><p class="lede">All the courts, and one road that goes everywhere. Tap a flame.</p><div class="mapbox"><svg id="mapsvg" viewBox="0 0 400 400" role="group" aria-label="Map of the realm"><image href="img/map.jpg" width="400" height="400"/></svg><div class="place" aria-live="polite"></div></div></div></section>
+<section class="page web framed f-realm" id="web"><div class="wrap"><h2>Who can't stand who</h2><p class="lede">Tap a crown to see his friends, his brothers, and who's still got his boots.</p><div class="webbox"><svg id="websvg" viewBox="0 0 640 640" role="group" aria-label="How the kings are connected"></svg><div class="webtext" aria-live="polite"></div></div></div></section>
+<section class="page ledger framed f-ledger" id="secrets"><div class="wrap"><h2>Pages from the Ledger</h2><p>These give away the worst of it. Break a seal only if you've finished, or if you can't help yourself.</p><div class="secrets"></div></div></section>
 </main>
 <footer><div class="wrap"><p>The Hollow Crowns is a series of roleplay stories by Luci. It's all made up, and everybody in it is an adult.</p><p><a href="#top">Light it again</a></p><a class="tobar" href="/"><img src="/img/bottles/hollow-crowns.webp" alt="" loading="lazy"><span><b>Back to the bar</b>Leave the candle. Take a bottle.</span></a></div></footer>
 <dialog id="prof" aria-labelledby="pname"></dialog>
-<script src="links.js"></script><script src="data.js?v=4"></script><script src="site.js?v=4"></script>
+<script src="links.js"></script><script src="data.js?v=4"></script><script src="site.js?v=5"></script>
 <script src="/alive/charm.js?v=3" data-scene="hollow-crowns" defer></script>
 </body></html>

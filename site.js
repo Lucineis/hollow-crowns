@@ -10,7 +10,9 @@ const found={};
 function pic(path,cb){if(path in found){found[path]&&cb(found[path]);return}
  const ext=["jpg","png","webp","jpeg"];let i=0;const t=new Image;t.onload=()=>{found[path]=t.src;cb(t.src)};t.onerror=()=>++i<ext.length?t.src=`img/${path}.${ext[i]}`:found[path]="";t.src=`img/${path}.${ext[0]}`}
 
-$(".arcade").innerHTML=MEN.map(m=>`<a class="arch" href="#${m.id}" style="--c:${m.c}"><span class="win"><img src="img/men/${m.id}.jpg" alt="" loading="lazy"></span><b>${m.name}</b><span>${m.title}</span></a>`).join("");
+const CROWN='<svg class="tip" viewBox="0 0 60 34" aria-hidden="true"><path d="M6 32 2 10l13 9L30 1l15 18 13-9-4 22z"/><circle cx="30" cy="24" r="3"/></svg>';
+$(".coins").innerHTML=MEN.map(m=>`<a class="coin" href="#k-${m.id}" style="--c:${m.c}"><img src="img/relics/${m.id}.jpg" alt=""><b>${m.name}</b></a>`).join("");
+$("#men").innerHTML=MEN.map(m=>`<section class="man framed f-${m.id}" id="k-${m.id}" style="--c:${m.c}"><div class="arch">${CROWN}<span class="win"><span><img src="img/men/${m.id}.jpg" alt="${m.name}" width="900" height="1350" loading="lazy"></span></span></div><div class="words"><h2>${m.name}</h2><p class="who">${m.title}</p><p class="hook">${m.hook}</p><button class="go" data-man="${m.id}">Meet ${m.name}</button></div></section>`).join("");
 $(".relics").innerHTML=MEN.map(m=>`<button class="relic" aria-expanded="false" style="--c:${m.c}"><img src="img/relics/${m.id}.jpg" alt="" loading="lazy"><span><b>${m.id==="rourke"?"The Huntsman's collar":m.title.replace("The ","").replace(" King","")+(m.id==="osric"?" King":"")+"'s crown"}</b><span class="ask">Tap to see what it takes</span><span class="ans">${m.burns}</span></span></button>`).join("");
 $(".relics").addEventListener("click",e=>{const b=e.target.closest(".relic");b&&b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!=="true")});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-man]");if(b)location.hash=b.dataset.man});
@@ -18,7 +20,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-man]");if(
 const ties=m=>`<ul class="ties">${Object.entries(m.ties).map(([k,v])=>`<li><button data-man="${k}" style="--c:${by(k).c}">${by(k).name}</button><br>${v}</li>`).join("")}</ul>`;
 const dlg=$("#prof");let home=0;
 function show(){const m=by(location.hash.slice(1));if(!m){dlg.open&&dlg.close();return}
- const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);
+ const link=(window.BOT_LINKS||{})[m.id];dlg.style.setProperty("--c",m.c);dlg.className="framed f-"+m.id;
  dlg.innerHTML=`<div class="bar"><button class="close">Close</button></div><div class="prof"><div class="pic"><img src="img/men/${m.id}.jpg" alt="${m.name}"></div><div class="info">
  <h2 id="pname" tabindex="-1" autofocus>${m.name}</h2><p>${m.title}. Looks ${m.looks}. ${m.id==="rourke"?"Rides with":"Rules"} ${m.court.replace(/^The /,"the ")}.</p><p class="hook">${m.hook}</p><p class="about">${m.about}</p>
  ${m.last?'<p class="warn">Play him last. All of the others are in his story, and it gives a lot away.</p>':""}
