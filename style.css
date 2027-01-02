@@ -204,7 +204,8 @@ html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
 .copy{border:0;background:color-mix(in srgb,var(--c) 26%,#07070d);padding:.75rem 1.8rem}
 .mood{display:grid;grid-template-columns:1fr 1fr;max-width:25rem;margin-inline:auto}.mood button{text-align:center;line-height:1.15;font-size:1rem;min-height:3rem;background:#0a0a14;background:linear-gradient(135deg,#5b4323,#2b1e10 45%,#4a361c);color:#ffe6ad;padding:.5rem 1rem}.mood button[aria-pressed=true]{background:var(--gilt);color:#1b0f02}
 .picks>p{text-align:center;margin-inline:auto}.pick{text-align:center}
-.pick img,.place img,.mapbox svg{padding:4px;background:var(--gilt);box-shadow:0 0 0 3px #07070d,0 0 0 4.5px #a8772f,0 12px 30px #000c}
+.pick img{box-shadow:0 0 0 1px #07070d,0 12px 30px #000c}
+.place img,.mapbox svg{padding:4px;background:var(--gilt);box-shadow:0 0 0 3px #07070d,0 0 0 4.5px #a8772f,0 12px 30px #000c}
 .relic{grid-template-columns:4.4rem 1fr;gap:.9rem;border-color:#f6d7932e}.relic img{width:4.4rem;height:4.4rem;padding:2px;border:0;background:var(--gilt);box-shadow:0 0 0 2px #07070d,0 0 0 3.5px var(--c)}
 .framed .mapbox,.framed .webbox{grid-template-columns:1fr}.place{text-align:center}.place p{margin-inline:auto}.names{justify-content:center}.place h3,.webtext h3{color:#f6d793;text-align:center}
 .webbox svg{width:calc(100% + 2.4rem);margin-inline:-1.2rem;justify-self:center}.node circle{stroke-width:5}.ties li{border-color:#f6d7932e}
