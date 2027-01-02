@@ -238,3 +238,5 @@ footer{background:linear-gradient(#07070dc0,#07070de0),url(img/frames/hall-mid.w
 
 /* the painted walls melt into the dark at the sides */
 @media(min-width:1100px){.framed.framed.framed{background:linear-gradient(90deg,var(--wall) calc(50% - var(--fw)/2),transparent calc(50% - var(--fw)/2 + 6rem),transparent calc(50% + var(--fw)/2 - 6rem),var(--wall) calc(50% + var(--fw)/2)) 0 0/100% 100% no-repeat,var(--f3) 50% 100%/var(--fw) auto no-repeat,var(--f1) 50% 0/var(--fw) auto no-repeat,var(--f2) 50% calc(var(--fw)*var(--t))/var(--fw) auto repeat-y,var(--wall)}}
+/* each man's own banner on his page */
+dialog .mban{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;margin:1.8rem auto;box-shadow:0 12px 32px #000a}
