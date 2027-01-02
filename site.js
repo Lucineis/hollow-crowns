@@ -37,7 +37,7 @@ addEventListener("hashchange",show);show();
 
 const mb=$(".mood");
 function mood(k){mb.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));
- $(".picks").innerHTML=`<p>${MOODS[k][1]}</p>`+MOODS[k][2].map(by).map(m=>`<button class="pick" data-man="${m.id}"><img src="img/banners/${m.id}.webp?v=2" alt="${m.name}, ${m.title}" loading="lazy"><span>${m.hook}</span></button>`).join("")}
+ $(".picks").innerHTML=`<p>${MOODS[k][1]}</p>`+MOODS[k][2].map(by).map(m=>`<button class="pick" data-man="${m.id}"><img src="img/banners/${m.id}.webp?v=3" alt="${m.name}, ${m.title}" loading="lazy"><span>${m.hook}</span></button>`).join("")}
 for(const k in MOODS){const b=document.createElement("button");b.dataset.k=k;b.textContent=MOODS[k][0];b.onclick=()=>mood(k);mb.append(b)}mood("funny");
 
 const NS="http://www.w3.org/2000/svg",ms=$("#mapsvg");
